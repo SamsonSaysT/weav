@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Graydon!!</title>
+
+<style>
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    
+    /* 2000s tiled GIF background */
+    background-image: url("gw.gif");
+    background-repeat: repeat;
+    background-position: top left;
+}
+
+/* Center container */
+.center-wrapper {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Keep image natural size (no zoom/stretch) */
+.center-wrapper img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+</style>
+
+</head>
+<body>
+
+<div class="center-wrapper">
+    <img src="image.jpg" alt="Centered Image">
+</div>
+
+</body>
+</html>
